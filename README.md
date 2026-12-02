@@ -1,20 +1,12 @@
 ### Hi there 👋
 
+**Bassam Azizi** — _Senior Full-Stack & Systems Engineer_ ✨  
+Building resilient web applications, backend APIs, and Linux infrastructure with Python (Django, FastAPI), React, TypeScript, and PostgreSQL.
 
-**bassam azizi** is _Front-End Web Developer_ ✨  Specialized in React.js, Gatsby.js and Next.js With a background in UX/UI Design, JAMstack oriented.
-
-
-- 🔭 I’m currently working on an Ecomerce Web platform.
-- 🌱 Learning is one of my vital daily habit.
-- 👯 I’m looking to collaborate on for a better digital experience.
-- 🤔 I’m looking for big step toward global positive impact.
-- 💬 Ask me about React, javaScript and Front-end web development in general, and let us have a great discussion.
-- 📫 How to reach me: pm.bassem@gmail.com | 00216 20 88 99 83
-- ⚡ Fun fact: TWO-YEARS could be a lot for a website, the ways in which websites are being designed and developed need to change at the same rate as browsers and devices are changing.
-
-
-
-
-
-
-
+- 🔭 Currently building full-stack platforms, internal tools, and data-driven web systems.
+- 🌱 Continuously refining backend architecture, system reliability, and Linux/DevOps workflows.
+- 👯 Open to collaborating on high-impact web, backend, and systems engineering projects.
+- 🤔 Focused on shipping dependable software with practical, real-world impact.
+- 💬 Ask me about Python, React/TypeScript, PostgreSQL, API design, or Linux/Debian workflows.
+- 📫 How to reach me: [pm.bassem@gmail.com](mailto:pm.bassem@gmail.com) | [GitHub](https://github.com/bassam-azizi)
+- ⚡ Fun fact: The best part of engineering isn't just solving complex puzzles—it's knowing that a well-architected system can quietly simplify someone's day on the other side of the screen.
